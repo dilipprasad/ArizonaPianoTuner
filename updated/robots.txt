@@ -1,0 +1,20 @@
+# robots.txt for Arizona Piano Tuner
+# Allow all search engines to crawl the site
+
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /private/
+
+# Specific rules for common bots
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+# Sitemap location
+Sitemap: https://arizonapianotuner.com/sitemap.xml
+
+# Crawl delay (optional - adds delay between requests)
+Crawl-delay: 1

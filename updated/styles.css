@@ -1,0 +1,298 @@
+/* ===========================
+   ARIZONA PIANO TUNER STYLES
+   Consolidated external CSS
+   =========================== */
+
+/* TYPOGRAPHY & GENERAL */
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #f8f9fb;
+}
+
+h1, h2, h3 {
+  font-family: 'Playfair Display', serif;
+  font-weight: 600;
+}
+
+/* NAVBAR */
+.navbar {
+  backdrop-filter: blur(10px);
+  background: rgba(0, 0, 0, 0.75) !important;
+}
+
+.navbar-brand {
+  font-weight: bold;
+}
+
+/* BANNER/HERO */
+.hero {
+  background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('images/piano-home.png') center/cover no-repeat;
+  color: white;
+  padding: 80px 0;
+  text-align: center;
+}
+
+/* LUXURY HEADER (Index page) */
+.luxury-header {
+  animation: fadeUp 1s ease forwards;
+  opacity: 0;
+}
+
+.luxury-name {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(28px, 4vw, 44px);
+  font-weight: 500;
+  letter-spacing: 1px;
+  margin-bottom: 5px;
+}
+
+.luxury-name span {
+  font-size: 0.5em;
+  letter-spacing: 2px;
+  margin-left: 8px;
+  opacity: 0.7;
+}
+
+.luxury-subtitle {
+  font-family: 'Inter', sans-serif;
+  font-size: 18px;
+  color: #ccc;
+  margin: 0;
+  letter-spacing: 1px;
+}
+
+.luxury-phone {
+  font-family: 'Inter', sans-serif;
+  font-size: 20px;
+  font-weight: 500;
+  margin-top: 5px;
+}
+
+/* ANIMATIONS */
+@keyframes fadeUp {
+  from {
+    transform: translateY(20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* BUTTONS */
+.btn-primary {
+  background: linear-gradient(135deg, #3b82f6, #6366f1);
+  border: none;
+  border-radius: 8px;
+  transition: 0.3s ease;
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(59, 130, 246, 0.3);
+}
+
+.btn-success {
+  background: linear-gradient(135deg, #10b981, #059669);
+  border: none;
+  border-radius: 8px;
+  transition: 0.3s ease;
+}
+
+.btn-success:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(16, 185, 129, 0.3);
+}
+
+/* FLOATING CALL BUTTON */
+.call-btn {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  border-radius: 50px;
+  padding: 14px 22px;
+  z-index: 999;
+}
+
+/* SECTIONS */
+.section {
+  padding: 80px 0;
+}
+
+.section.bg-light {
+  background-color: #f8f9fb;
+}
+
+/* CARDS */
+.card-custom {
+  border: none;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  transition: 0.3s ease;
+}
+
+.card-custom:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12);
+}
+
+.content-card {
+  background: #fff;
+  padding: 25px;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  margin-bottom: 20px;
+}
+
+.pricing-box {
+  background: #fff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+}
+
+/* CTA BOX */
+.cta-box {
+  background: #111;
+  color: white;
+  padding: 40px;
+  border-radius: 16px;
+  text-align: center;
+  margin-top: 50px;
+}
+
+.cta-box h2 {
+  color: white;
+}
+
+/* GALLERY */
+.gallery-card {
+  overflow: hidden;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  transition: 0.3s ease;
+}
+
+.gallery-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+}
+
+.gallery-img {
+  height: 220px;
+  object-fit: cover;
+  transition: 0.4s ease;
+}
+
+.gallery-card:hover img {
+  transform: scale(1.1);
+}
+
+/* ACCORDION */
+.accordion-item {
+  border: none;
+  border-radius: 12px;
+  margin-bottom: 12px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+}
+
+.accordion-button {
+  font-weight: 600;
+  border-radius: 12px !important;
+}
+
+.accordion-button:not(.collapsed) {
+  background-color: #f0f4f8;
+  color: #333;
+}
+
+/* UTILITY CLASSES */
+.rounded-xl {
+  border-radius: 20px;
+}
+
+.img-fluid {
+  max-width: 100%;
+  height: auto;
+}
+
+/* FOOTER */
+footer {
+  background: #111;
+  color: #bbb;
+  padding: 40px 0;
+}
+
+footer h5 {
+  color: #fff;
+  font-weight: 600;
+}
+
+footer p {
+  margin-bottom: 0.5rem;
+  font-size: 0.95rem;
+}
+
+footer a {
+  color: #3b82f6;
+  text-decoration: none;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .hero {
+    padding: 60px 0;
+  }
+
+  .section {
+    padding: 60px 0;
+  }
+
+  .call-btn {
+    bottom: 15px;
+    right: 15px;
+    padding: 12px 18px;
+    font-size: 0.9rem;
+  }
+
+  .cta-box {
+    padding: 30px;
+    margin-top: 30px;
+  }
+
+  .gallery-img {
+    height: 180px;
+  }
+}
+
+/* ACCESSIBILITY */
+a:focus {
+  outline: 2px solid #3b82f6;
+  outline-offset: 2px;
+}
+
+button:focus {
+  outline: 2px solid #3b82f6;
+  outline-offset: 2px;
+}
+
+/* SKIP NAVIGATION LINK */
+.skip-nav {
+  position: absolute;
+  top: -40px;
+  left: 0;
+  background: #3b82f6;
+  color: white;
+  padding: 8px;
+  text-decoration: none;
+  z-index: 100;
+}
+
+.skip-nav:focus {
+  top: 0;
+}
